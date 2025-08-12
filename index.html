@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker & Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>🎨 Color Picker & Generator</h1>
+
+        <div class="color-display" id="colorDisplay"></div>
+
+        <div class="picker-section">
+            <input type="color" id="colorPicker">
+            <button id="generateBtn">Random Color</button>
+        </div>
+
+        <div class="color-values">
+            <p>HEX: <span id="hexValue">#ffffff</span> <button class="copy-btn" data-target="hexValue">📋</button></p>
+            <p>RGB: <span id="rgbValue">rgb(255, 255, 255)</span> <button class="copy-btn" data-target="rgbValue">📋</button></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
